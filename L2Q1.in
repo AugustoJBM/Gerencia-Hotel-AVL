@@ -1,0 +1,13 @@
+getReservas 666
+inserir 666 12345
+getReservas 666
+getReservas 777
+inserir 777 909090
+getReservas 777
+inserir 777 878787
+reset
+
+getReservas 123 
+inserir 123 99999
+getReservas 123 
+

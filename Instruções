@@ -1,0 +1,4 @@
+gcc gerencia_hotel_avl.c -o gerencia -> COMPILA
+
+./gerencia < L2Q1.in > L2Q1.out -> EXECUTA NO CMD
+cmd /c "gerencia < L2Q1.in > L2Q1.out" -> EXECUTA NO POERSHELL DO VSCODE

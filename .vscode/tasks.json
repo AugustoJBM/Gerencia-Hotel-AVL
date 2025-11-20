@@ -1,0 +1,24 @@
+// .vscode/tasks.json
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build hotel project",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                // Compila seu arquivo C
+                "${workspaceFolder}/gerencia_hotel_avl.c", 
+                // Cria o executável 'gerencia'
+                "-o",
+                "${workspaceFolder}/gerencia",
+                "-g"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "Tarefa de compilação C/C++ para o projeto de hotel"
+        }
+    ]
+}

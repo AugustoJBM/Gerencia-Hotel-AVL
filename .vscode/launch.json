@@ -1,0 +1,27 @@
+// .vscode/launch.json
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Executar: Gerência Hotel AVL (Redirecionamento)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/gerencia", 
+            "args": [
+                // Redirecionamento de ENTRADA
+                "<",
+                "${workspaceFolder}/L2Q1.in", 
+                // Redirecionamento de SAÍDA
+                ">",
+                "${workspaceFolder}/L2Q1.out" 
+            ],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            // Certifique-se de que esta tarefa corresponde ao seu tasks.json:
+            "preLaunchTask": "build hotel project" 
+        }
+    ]
+}

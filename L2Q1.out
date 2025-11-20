@@ -1,0 +1,14 @@
+Conjunto #1
+nao existe quarto 666
+quarto 666 com repositorio 12345 inserido no nivel 0
+Numero: 666, Reservas: 12345, Nivel: 0
+nao existe quarto 777
+quarto 777 com repositorio 909090 inserido no nivel 1
+Numero: 777, Reservas: 909090, Nivel: 1
+ja existe quarto 777 no nivel 1 com outro repositorio
+
+Conjunto #2
+nao existe quarto 123
+quarto 123 com repositorio 99999 inserido no nivel 0
+Numero: 123, Reservas: 99999, Nivel: 0
+
